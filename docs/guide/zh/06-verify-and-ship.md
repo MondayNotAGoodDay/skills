@@ -123,7 +123,7 @@
 /statechart what the user sees when they edit a note offline
 ```
 
-[`/statechart`](../../../skills/pstack/statechart/SKILL.md) 画一张用户所见的 Mermaid 状态图，由 TLA+ 模型生成，所以图和被检查的模型不可能漂移。读者的规则（"离线时你永远看不到 Synced"）变成不变式。图上标出破坏每条规则的状态，报告用读者的话给出通往它的最短路径。交付前，智能体在真实代码里复现每条 bug 路径，免得建模错误以 bug 的身份到达读者。
+[`/statechart`](../../../skills/pstack/statechart/SKILL.md) 画一张用户所见的 Mermaid 状态图，由 TLA+ 模型生成，所以图和被检查的模型不可能漂移。读者的规则（"离线时你永远看不到 Synced"）变成不变式。图上标出破坏每条规则的状态，报告用读者的话给出通往它的最短路径。交付前，智能体在真实代码里复现每条 bug 路径，免得建模错误以 bug 的身份到达读者。它也能把 Lean 4 证明编译成引理依赖流程图与证明树，标出未证明缺口、失败步骤、原生代码和自定义公理。
 
 ## 开 PR
 

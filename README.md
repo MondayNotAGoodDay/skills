@@ -82,7 +82,7 @@ Without a profile, skills still run. They spawn a general-purpose subagent with 
 | [reframe](skills/pstack/reframe/SKILL.md) | You can't name what you're building, so you can't ask for it clearly. If the description could name more than one problem, it lists the two or three it could be, with the sign that tells each apart, and picks the likeliest. Then it teaches the expert words and rewrites the description. |
 | [create-formal-verification-skill](skills/pstack/create-formal-verification-skill/SKILL.md) | Prove one property tests rarely reach, and leave a project skill that rechecks it. |
 | [maintain-formal-verification-skill](skills/pstack/maintain-formal-verification-skill/SKILL.md) | After covered code changes, bring the formal verification back in line and say whether a failure is drift or a bug. |
-| [statechart](skills/pstack/statechart/SKILL.md) | Check a TLA+ model and draw what the user sees as a Mermaid statechart, mark each state that breaks a rule, and give the shortest path to each one. |
+| [statechart](skills/pstack/statechart/SKILL.md) | Check a TLA+ model or a Lean 4 proof and draw it as Mermaid, mark each rule break or unproven gap, and give the shortest path to each one. |
 
 The rest (`blast-radius`, `recall`, `reflect`, `tdd`, `unslop`, `no-comments`, the 24 `principle-*` skills, and others) are in [skills/pstack/](skills/pstack/).
 
