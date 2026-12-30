@@ -72,7 +72,8 @@
       "skills": [
         "eli5",
         "show-me",
-        "html-plan"
+        "html-plan",
+        "maven-cve-audit"
       ]
     }
   ]

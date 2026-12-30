@@ -102,6 +102,7 @@ The rest (`blast-radius`, `recall`, `reflect`, `tdd`, `unslop`, `no-comments`, t
 | [eli5](skills/other/eli5/SKILL.md) | Dead-simple picture explainer (`/eli5 <topic>`) |
 | [show-me](skills/other/show-me/SKILL.md) | Visual diagrams / code-shape sketches for the current topic |
 | [html-plan](skills/other/html-plan/SKILL.md) | An implementation plan as one reviewable HTML page (`/html-plan <what to build>`) |
+| [maven-cve-audit](skills/other/maven-cve-audit/SKILL.md) | Audit Maven/Java dependencies against OSV & GHSA/NVD, verify codebase reachability, and validate compatibility-checked upgrades (`/maven-cve-audit [scan \| reachability \| upgrade]`) |
 
 ## Layout
 
@@ -113,7 +114,7 @@ skills/
       references/  optional: long reference the skill reads on demand
       runtime/     optional: scripts the skill runs
       examples/    optional: a worked example
-  other/           standalone skills (eli5, show-me, html-plan)
+  other/           standalone skills (eli5, show-me, html-plan, maven-cve-audit)
     <skill-name>/
       SKILL.md
 skills.sh.json     groupings for the skills.sh repo page
