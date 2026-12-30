@@ -102,6 +102,7 @@ Skills 从不点名某个 harness 的工具或模型。它们只说「用只读�
 | [eli5](skills/other/eli5/SKILL.md) | 极简图示讲解（`/eli5 <topic>`） |
 | [show-me](skills/other/show-me/SKILL.md) | 当前话题的可视化图 / 代码形状草图 |
 | [html-plan](skills/other/html-plan/SKILL.md) | 把实现计划做成一页可审阅的 HTML（`/html-plan <要做什么>`） |
+| [maven-cve-audit](skills/other/maven-cve-audit/SKILL.md) | 基于 OSV 与 GHSA/NVD 审计 Maven/Java 依赖 CVE、核查代码真实可达性并执行兼容性受控升级（`/maven-cve-audit [scan \| reachability \| upgrade]`） |
 
 ## 目录结构
 
@@ -113,7 +114,7 @@ skills/
       references/  可选：skill 按需读取的长参考
       runtime/     可选：skill 运行的脚本
       examples/    可选：完整示例
-  other/           独立 skills（eli5、show-me、html-plan）
+  other/           独立 skills（eli5、show-me、html-plan、maven-cve-audit）
     <skill-name>/
       SKILL.md
 skills.sh.json     skills.sh 仓库页分组
